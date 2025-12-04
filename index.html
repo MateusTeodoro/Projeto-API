@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API - TVMaze Explorer</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <h1>Explorer de Séries de TV</h1>
+
+    <!-- Div para entradas -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Digite o nome da série (ex: The Office)">
+        <button onclick="buscarSerie()">Pesquisar</button>
+        <p id="statusMessage" class="loading"></p>
+    </div>
+
+    <!-- Div para resultados -->
+    <div id="results-container">
+
+        <!-- Espaço para informações da série -->
+        <div class="show-header" id="showHeader">
+            
+        </div>
+
+        <div class="lists-container">
+            <!-- Espaço para informação do elenco -->
+            <div class="list-box">
+                <h3>📺 Elenco Principal</h3>
+                <ul id="castList"></ul>
+            </div>
+
+            <!-- Espaço para informação de episódios-->
+            <div class="list-box">
+                <h3>📅 Lista de Episódios</h3>
+                <ul id="episodesList"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

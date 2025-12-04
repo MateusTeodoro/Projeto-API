@@ -1,0 +1,136 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: #f4f4f9;
+    color: #333;
+
+    background-image: url(/imagens/fundo.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* ---------------------------------------------- BUSCA ----------------------------------------------*/
+
+.search-box {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+input {
+    padding: 12px;
+    width: 60%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 25px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* ---------------------------------------------- Resultados ----------------------------------------------*/
+
+#results-container {
+    display: none;
+    /* Começa escondido */
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho da série */
+.show-header {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+}
+
+/* Ícone da série */
+.show-header img {
+    max-width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.show-header h2 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+/* Elenco e Episódios */
+.lists-container {
+    display: flex;
+    gap: 40px;
+}
+
+.list-box {
+    flex: 1;
+}
+
+.list-box h3 {
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+ul {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-left: 20px;
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #f8f9fa;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    border-left: 4px solid #ddd;
+}
+
+li:hover {
+    border-left-color: #007bff;
+    background: #e9ecef;
+}
+
+/* ---------------------------------------------- Mensagens de Status ----------------------------------------------*/
+
+.loading {
+    color: #666;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.error {
+    color: #d9534f;
+    font-weight: bold;
+    margin-top: 10px;
+}
